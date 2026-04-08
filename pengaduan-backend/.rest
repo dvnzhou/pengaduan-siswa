@@ -1,0 +1,9 @@
+### siswa List
+
+GET http://localhost:1337/api/siswas
+
+### kategori List
+GET http://localhost:1337/api/kategoris
+
+### aspirasi List
+GET http://localhost:1337/api/aspirasis

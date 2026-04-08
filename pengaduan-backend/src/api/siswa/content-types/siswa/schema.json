@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "siswas",
+  "info": {
+    "singularName": "siswa",
+    "pluralName": "siswas",
+    "displayName": "siswa"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nis": {
+      "type": "biginteger"
+    },
+    "kelas": {
+      "type": "string"
+    },
+    "user": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "aspirasis": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::aspirasi.aspirasi",
+      "mappedBy": "siswas"
+    }
+  }
+}

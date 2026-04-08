@@ -1,0 +1,53 @@
+{
+  "kind": "collectionType",
+  "collectionName": "aspirasis",
+  "info": {
+    "singularName": "aspirasi",
+    "pluralName": "aspirasis",
+    "displayName": "aspirasi"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "lokasi": {
+      "type": "string"
+    },
+    "keterangan": {
+      "type": "text"
+    },
+    "status_aspirasi": {
+      "type": "enumeration",
+      "enum": [
+        "menunggu",
+        "proses",
+        "selesai"
+      ]
+    },
+    "feedback": {
+      "type": "text"
+    },
+    "respondedAt": {
+      "type": "datetime"
+    },
+    "siswas": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::siswa.siswa",
+      "inversedBy": "aspirasis"
+    },
+    "kategorises": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::kategori.kategori",
+      "inversedBy": "aspirasis"
+    },
+    "users_permissions_user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "aspirasis"
+    }
+  }
+}
